@@ -13,10 +13,12 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
 
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=TriTacLe&show_icons=true&theme=radical&include_all_commits=true
@@ -24,7 +26,7 @@ jobs:
           token: ${{ secrets.STATS_PAT || secrets.GITHUB_TOKEN }}
 
       - name: Generate WakaTime card
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: wakatime
           options: username=TriTacLe&layout=compact&theme=radical&hide=lua,systemd,maven%20pom,cmake,java%20module,mdx,gitignore%20file,csv%2Ftsv,javascript,vue.js,astro,svelte,dart,glsl,other,markdown,toml,json,yaml,vue,image%20(svg),makefile,css,xml,git%20config,docker,java%20properties,csv,tex,gitignore,text,html,ini,sshconfig,http%20request,nginx%20configuration%20file,jupyter%20notebook,plantuml,prisma,conf,ignore%20list,properties,hyprlang,tsconfig,mermaid,dockerfile&langs_count=14
@@ -43,6 +45,6 @@ jobs:
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add *.svg
+          git add -- *.svg
           git commit -q -m "Update README cards"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

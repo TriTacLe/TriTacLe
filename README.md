@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/tri-tac-le-a918a2236/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn" height="22" /></a>
   &nbsp;·&nbsp;
-  Bachelor of Engineering in Computer Science at NTNU, exchange at UCT
+  Bachelor of Engineering in Computer Science at NTNU, exchange semester at UCT in 2026
   &nbsp;·&nbsp;
   <a href="https://tritacle.no"><img src="https://custom-icon-badges.demolab.com/badge/tritacle.no-222222?logo=globe&logoColor=fff" alt="Website" height="22" /></a>
 </p>
